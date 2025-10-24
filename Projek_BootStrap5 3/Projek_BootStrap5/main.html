@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnowrunnerMAP</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+      <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<div class="container-fluid">
+  <div class="row">
+
+    <div class="col-lg-3 sidebar">
+        <div id="nav" class="p-2 border border-dark border-3 d-flex justify-content-between align-items-center">
+      <div class="h5 mb-0" id="block_nav1">Budynki</div>
+        <label class="switch mb-0" id="block_nav2">
+            <input type="checkbox" id="ch1" onclick="sow('Bud')">
+            <span class="slider round"></span>
+        </label>
+      </div>
+      
+
+      <div class="Bud">
+        <ul>
+          <li class="factory">Fabryka</li>
+          <li class="warehouse">Magazyn</li>
+          <li class="lumberjack">Punkt tartaczny</li>
+          <li class="farm">Farma</li>
+          <li class="fuel">Stacja paliw</li>
+          <li class="townstorage">Magazyn miej.</li>
+          <li class="sawmill">Tartak</li>
+          <li class="trailershop">Sklep z przyczepami</li>
+          <li class="trailershop">Sklep z przyczepami</li>
+        </ul>
+      </div>
+
+     <div id="nav" class="p-2 border border-dark border-3 d-flex justify-content-between align-items-center">
+      <div class="h5 mb-0" id="block_nav1">Warsztaty</div>
+        <label class="switch mb-0" id="block_nav2">
+            <input type="checkbox" id="ch1" onclick="sow('Gar')">
+            <span class="slider round"></span>
+        </label>
+     </div>
+
+     <div class="Gar">
+        <ul>
+          <li class="garage">Wjazd do garażu</li>
+        </ul>
+      </div>
+
+     <div id="nav" class="p-2 border border-dark border-3 d-flex justify-content-between align-items-center">
+      <div class="h5 mb-0" id="block_nav1">Bramy</div>
+        <label class="switch mb-0" id="block_nav2">
+            <input type="checkbox" id="ch1" onclick="sow('Bram')">
+            <span class="slider round"></span>
+        </label>
+     </div>
+
+     <div class="Bram">
+        <ul>
+          <li class="gateway">Zapora Smithville</li>
+        </ul>
+     </div>
+
+     <div id="nav" class="p-2 border border-dark border-3 d-flex justify-content-between align-items-center">
+      <div class="h5 mb-0" id="block_nav1">Punkty zainteresowania</div>
+        <label class="switch mb-0" id="block_nav2">
+            <input type="checkbox" id="ch1" onclick="sow('Punkza')">
+            <span class="slider round"></span>
+        </label>
+     </div>
+
+     <div class="Punkza">
+        <ul>
+          <li class="tag">HIDDEN TAG</li>
+          <li class="tag">HIDDEN TAG</li>
+          <li class="tag">HIDDEN TAG</li>
+        </ul>
+     </div>
+
+     <div id="nav" class="p-2 border border-dark border-3 d-flex justify-content-between align-items-center">
+      <div class="h5 mb-0" id="block_nav1">Obserwacje</div>
+        <label class="switch mb-0" id="block_nav2">
+            <input type="checkbox" id="ch1" onclick="sow('Ob')">
+            <span class="slider round"></span>
+        </label>
+     </div>
+
+      <div class="Ob">
+        <ul>
+          <li class="wolf">Wilk</li>
+          <li class="wolf">Wilk</li>
+          <li class="wolf">Wilk</li>
+          <li class="wolf">Wilk</li>
+          <li class="wolf">Wilk</li>
+          <li class="wolf">Wilk</li>
+          <li class="wolf">Wilk</li>
+        </ul>
+     </div>
+
+     <div id="nav" class="p-2 border border-dark border-3 d-flex justify-content-between align-items-center">
+      <div class="h5 mb-0" id="block_nav1">Modyfikacje</div>
+        <label class="switch mb-0" id="block_nav2">
+            <input type="checkbox" id="ch1" onclick="sow('Mod')">
+            <span class="slider round"></span>
+        </label>
+     </div>
+
+      <div class="Mod">
+        <ul>
+          <li class="mod">Si-6V/2100T</li>
+          <li class="mod">AAT-8V 5,2 Custom</li>
+          <li class="mod">SnowRunner</li>
+          <li class="mod">Włączany AWD</li>
+          <li class="mod">Podwyższone</li>
+          <li class="mod">Podwyższone</li>
+          <li class="mod">Podwyższone</li>
+        </ul>
+     </div>
+
+     <div id="nav" class="p-2 border border-dark border-3 d-flex justify-content-between align-items-center">
+      <div class="h5 mb-0" id="block_nav1">Modyfikacje</div>
+        <label class="switch mb-0" id="block_nav2">
+            <input type="checkbox" id="ch1" onclick="sow('Tower')">
+            <span class="slider round"></span>
+        </label>
+     </div>
+
+     <div class="Tower">
+        <ul>
+          <div><li class="tower">Wieża obserwacyjna</li></div>
+          <div><li class="tower">Wieża obserwacyjna</li></div>
+          <div><li class="tower">Wieża obserwacyjna</li></div>
+          <div><li class="tower">Wieża obserwacyjna</li></div>
+          <div><li class="tower">Wieża obserwacyjna</li></div>
+          <div><li class="tower">Wieża obserwacyjna</li></div>
+          <div><li class="tower">Wieża obserwacyjna</li></div>
+       </ul>
+     </div>
+
+    </div>
+    
+
+      <div class="col-9 map-container d-flex justify-content-center align-items-center">
+       <div class="map-wrapper">
+          <img id="map" src="black_river_blank.webp" alt="Mapa" class="map img-fluid">
+
+         <div class="Bud">
+            <img src="obrazki/factoryImg.png" class="map-icon" style="top: 16%; left: 81%;">
+            <img src="obrazki/constructionWarehouseImg.png" class="map-icon " style="top: 61%; left: 79%;">
+            <img src="obrazki/lumberjackImg.png" class="map-icon" style="top: 30%; left: 62%;">
+            <img src="obrazki/farmImg.png" class="map-icon" style="top: 83%; left: 44%;">
+            <img src="obrazki/fuelStationImg.png" class="map-icon" style="top: 61%; left: 19%;">
+            <img src="obrazki/townStorage.png" class="map-icon" style="top: 44%; left: 17%;">
+            <img src="obrazki/sawmillImg.png" class="map-icon" style="top: 58%; left: 32%;">
+            <img src="obrazki/trailerShopImg40.png" class="map-icon" style="top: 83%; left: 62%;">
+            <img src="obrazki/trailerShopImg40.png" class="map-icon" style="top: 16%; left: 19%;">
+         </div>
+
+         <img src="obrazki/garageImg.png" class="map-icon Gar" style="top: 80%; left: 62%;">
+
+         <img src="obrazki/gatewayImg.png" class="map-icon Bram" style="top: 14%; left: 10%;">
+
+         <div class="Punkza">
+            <img src="obrazki/graffiti.png" class="map-icon" style="top: 47%; left: 14%;">
+            <img src="obrazki/graffiti.png" class="map-icon" style="top: 86%; left: 45%;">
+            <img src="obrazki/graffiti.png" class="map-icon" style="top: 79%; left: 64%;">
+         </div>
+
+         <div class="Ob">
+            <img src="obrazki/wolf.png" class="map-icon" style="top: 85%; left: 25%;">
+            <img src="obrazki/wolf.png" class="map-icon" style="top: 75%; left: 21%;">
+            <img src="obrazki/wolf.png" class="map-icon" style="top: 66%; left: 21%;">
+            <img src="obrazki/wolf.png" class="map-icon" style="top: 64%; left: 50%;">
+            <img src="obrazki/wolf.png" class="map-icon" style="top: 59%; left: 70%;">
+            <img src="obrazki/wolf.png" class="map-icon" style="top: 18%; left: 62%;">
+            <img src="obrazki/wolf.png" class="map-icon" style="top: 31%; left: 27%;">
+         </div>
+
+         <div class="Mod">
+            <img src="obrazki/upgrade.png" class="map-icon" style="top: 41%; left: 6%;">
+            <img src="obrazki/upgrade.png" class="map-icon" style="top: 60%; left: 9%;">
+            <img src="obrazki/upgrade.png" class="map-icon" style="top: 50%; left: 39%;">
+            <img src="obrazki/upgrade.png" class="map-icon" style="top: 36%; left: 45%;">
+            <img src="obrazki/upgrade.png" class="map-icon" style="top: 58%; left: 52%;">
+            <img src="obrazki/upgrade.png" class="map-icon" style="top: 85%; left: 52%;">
+            <img src="obrazki/upgrade.png" class="map-icon" style="top: 81.5%; left: 60%;">
+         </div>
+
+         <div class="Tower">
+            <div><img src="obrazki/watchTowerImg.png" class="map-icon" style="top: 92%; left: 58%;"></div>
+            <div><img src="obrazki/watchTowerImg.png" class="map-icon" style="top: 89%; left: 30%;"></div>
+            <div><img src="obrazki/watchTowerImg.png" class="map-icon" style="top: 78%; left: 9%;"></div>
+            <div><img src="obrazki/watchTowerImg.png" class="map-icon" style="top: 58%; left: 23.5%;"></div>
+            <div><img src="obrazki/watchTowerImg.png" class="map-icon" style="top: 28%; left: 19%;"></div>
+            <div><img src="obrazki/watchTowerImg.png" class="map-icon" style="top: 57%; left: 63%;"></div>
+            <div><img src="obrazki/watchTowerImg.png" class="map-icon" style="top: 42%; left: 57%;"></div>
+            <div><img src="obrazki/watchTowerImg.png" class="map-icon" style="top: 14%; left: 64%;"></div>
+         </div>
+
+       </div>
+    </div>
+
+  </div>
+</div>
+<script src="skrypt.js"></script>
+</body>
+</html>
